@@ -18,5 +18,5 @@
 [[assets/images/SaveData.png]]
 
 ### A note on storage
-Local storage should persist as long as the app is installed and your phone does not spontaneously combust (or otherwise become inoperable). That being said, having your data backed up somewhere else is almost certainly never a bad idea. Saved Files can be shared to any app on your phone that accepts file. To do this, tap a file in the Saved File and press the Share button (arrow icon).
+Local storage should persist as long as the app is installed and your phone does not spontaneously combust (or otherwise become inoperable). That being said, having your data backed up somewhere else is almost certainly never a bad idea. Saved Files can be shared to any app on your phone that accepts files. To do this, tap a file in the Saved File and press the Share button (right arrow icon).
 
